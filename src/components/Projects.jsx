@@ -1,4 +1,8 @@
 import { useScrollReveal } from "../hooks/useScrollReveal";
+import RepoMindImg from "../RepoMind.png";
+import CodeMentorImg from "../CodeMentor.png";
+import FarmMarketImg from "../FarmMarket.png";
+
 
 function ProjectCard({ project, index }) {
   const cardRef = useScrollReveal();
@@ -124,20 +128,37 @@ function ProjectCard({ project, index }) {
         </div>
 
         {/* Visual */}
-        <div
-          className={`hidden lg:block relative overflow-hidden ${i % 2 !== 0 ? "lg:order-1" : ""}`}
-          style={{ backgroundColor: project.accent }}
-        >
-          <div className="absolute inset-0 flex items-center justify-center p-6">
-            {project.visual}
-          </div>
-          <div
-            className="absolute inset-0"
-            style={{
-              background: `radial-gradient(ellipse at center, ${project.color}08 0%, transparent 70%)`,
-            }}
-          />
-        </div>
+<div
+  className={`hidden lg:block relative overflow-hidden ${
+    i % 2 !== 0 ? "lg:order-1" : ""
+  }`}
+  style={{ backgroundColor: project.accent }}
+>
+  <div className="absolute inset-0 flex items-center justify-center p-6">
+    {project.image ? (
+      <div className="w-full h-full flex items-center justify-center">
+        <img
+          src={project.image}
+          alt={`${project.name} screenshot`}
+          className="max-w-full max-h-full object-contain rounded-xl shadow-2xl"
+        />
+      </div>
+    ) : (
+      project.visual
+    )}
+  </div>
+
+  <div
+    className="absolute inset-0 pointer-events-none"
+    style={{
+      background: `radial-gradient(
+        ellipse at center,
+        ${project.color}08 0%,
+        transparent 70%
+      )`,
+    }}
+  />
+</div>
       </div>
     </div>
   );
@@ -173,9 +194,10 @@ const projects = [
       { label: "Services", value: "3" },
     ],
     color: "#8b5cf6",
-    accent: "#170b2c",
-    featured: true,
-    visual: (
+accent: "#170b2c",
+featured: true,
+image: RepoMindImg,
+visual: (
       <svg
         viewBox="0 0 320 180"
         className="w-full h-full"
@@ -224,8 +246,9 @@ const projects = [
       { label: "Users", value: "20+" },
     ],
     color: "#6ee7b7",
-    accent: "#0a2e22",
-    visual: (
+accent: "#0a2e22",
+image: CodeMentorImg,
+visual: (
       <svg
         viewBox="0 0 320 180"
         className="w-full h-full"
@@ -414,8 +437,9 @@ const projects = [
       { label: "Stack", value: "Full Stack" },
     ],
     color: "#34d399",
-    accent: "#0a2a1e",
-    visual: (
+accent: "#0a2a1e",
+image: FarmMarketImg,
+visual: (
       <svg
         viewBox="0 0 320 180"
         className="w-full h-full"
