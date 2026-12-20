@@ -2,7 +2,7 @@ import { useScrollReveal } from "../hooks/useScrollReveal";
 
 const highlights = [
   { label: "University", value: "NIT Delhi", sub: "B.Tech CSE" },
-  { label: "CGPA", value: "8.19", sub: "Current" },
+  { label: "CGPA", value: "8.27", sub: "Current" },
   { label: "DSA Solved", value: "500+", sub: "Across Platforms" },
   { label: "LeetCode", value: "Knight", sub: "1900+ Rating" },
 
