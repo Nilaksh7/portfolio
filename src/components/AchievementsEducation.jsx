@@ -9,12 +9,12 @@ const achievements = [
   },
   {
     title: "Knight",
-    desc: "LeetCode — 1850+ Contest Rating",
+    desc: "LeetCode — 1900+ Contest Rating",
     icon: "♞",
     color: "#f97316",
   },
   {
-    title: "Pupil",
+    title: "Specialist",
     desc: "Codeforces — Competitive Programming",
     icon: "⚔️",
     color: "#60a5fa",
@@ -57,7 +57,7 @@ const education = [
     degree: "B.Tech — Computer Science & Engineering",
     institution: "NIT Delhi",
     period: "2024 – Expected 2028",
-    grade: "CGPA: 8.19",
+    grade: "CGPA: 8.27",
     color: "#6ee7b7",
   },
   {
