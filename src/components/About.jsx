@@ -4,9 +4,9 @@ const highlights = [
   { label: "University", value: "NIT Delhi", sub: "B.Tech CSE" },
   { label: "CGPA", value: "8.19", sub: "Current" },
   { label: "DSA Solved", value: "500+", sub: "Across Platforms" },
-  { label: "LeetCode", value: "Knight", sub: "1850+ Rating" },
+  { label: "LeetCode", value: "Knight", sub: "1900+ Rating" },
 
-  { label: "Codeforces", value: "Pupil", sub: "Competitive Programmer" },
+  { label: "Codeforces", value: "Specialist", sub: "Competitive Programmer" },
 
   
   { label: "Featured Project", value: "RepoMind", sub: "RAG + LLM Platform" },
@@ -51,11 +51,11 @@ export default function About() {
   </span>{" "}
   across multiple coding platforms and hold a{" "}
   <span className="text-[#e2e8f0] font-medium">
-    Knight rating (1850+) on LeetCode
+    Knight rating (1900+) on LeetCode
   </span>{" "}
   and{" "}
   <span className="text-[#e2e8f0] font-medium">
-    Pupil rating on Codeforces
+    Specialist rating on Codeforces
   </span>
   . I also secured{" "}
   <span className="text-[#e2e8f0] font-medium">
